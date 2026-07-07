@@ -1,1 +1,1 @@
-Welcome to the vollachia-api wiki!
+Olá, essa é a Wiki da API do projeto Vollachia. Aqui você irá encotrar detalhes do funcionamento interno da aplicação, operações, permissões, funcionalidades, rotinas e muito mais!
